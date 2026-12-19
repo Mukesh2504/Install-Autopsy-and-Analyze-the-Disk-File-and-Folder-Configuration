@@ -1,5 +1,6 @@
 # Install Autopsy and Analyze the Disk File and Folder Configuration
-
+# NAME: MUKESH A
+# REG NO: 212223040118
 ## AIM
 To install **Autopsy** and use it to analyze the disk’s file and folder configuration for forensic investigation.
 
@@ -52,6 +53,14 @@ Export or recover files if required for the investigation.
 
 ## OUTPUT:
 File and Folder Configuration Analysis Results
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/c0b7f6ce-7ab1-4136-acda-4c5e87a9be5b" />
+
+<img width="1917" height="1037" alt="image" src="https://github.com/user-attachments/assets/6ecc39fc-26bb-40e0-acd4-9ef64ecd66e1" />
+
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/533f8409-581d-4a1f-8a97-c6aeee28c817" />
+
+
+
 
 ## RESULT:
 Autopsy was installed successfully and used to analyze disk, file, and folder configuration for forensic investigation.
